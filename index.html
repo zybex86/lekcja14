@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Ściśle tajna strona</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div id="container">
+    <h1>Strefa Tajna</h1>
+    <div class="password-row">
+      <input type="password" id="password-input" placeholder="Wpisz hasło">
+      <button type="button" id="toggle-password" aria-label="Pokaż hasło">Pokaż</button>
+    </div>
+
+    <div id="captcha-box">
+      <p id="captcha-question" class="captcha-question"></p>
+      <input type="text" id="captcha-input" inputmode="numeric" placeholder="Odpowiedź">
+      <button type="button" id="captcha-refresh" aria-label="Wygeneruj nowe działanie">Nowe działanie</button>
+    </div>
+
+    <button type="button" id="check-btn">Sprawdź</button>
+    <p id="message"></p>
+
+    <div id="secret" class="hidden">
+      <h2>Udało Ci się!</h2>
+      <p>Tajna Wiadomość: o 17 resetują się zadania w MMF</p>
+      <button type="button" id="fun-btn">Zrób deszcz ze szczęścia</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>

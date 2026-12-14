@@ -1,0 +1,98 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #1a1a2e;
+  color: #e0e0e0;
+  transition: background-color 1.8s ease;
+}
+
+#container {
+  text-align: center;
+  padding: 40px;
+  border-radius: 12px;
+  background-color: #16213e;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #0f3460;
+  border-radius: 8px;
+  background-color: #1a1a2e;
+  color: #e0e0e0;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #e94560;
+  color: white;
+  cursor: pointer;
+}
+
+button:disabled,
+input:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.password-row,
+#captcha-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 0;
+  flex-wrap: wrap;
+}
+
+#toggle-password,
+#captcha-refresh,
+#fun-btn {
+  background-color: #0f3460;
+}
+
+.hidden {
+  display: none;
+}
+
+.granted {
+  background-color: #25c180;
+}
+
+.denied {
+  background-color: #fa3959;
+}
+
+#message {
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.captcha-question {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color:#e94560;
+}
+
+.confetti {
+  position: fixed;
+  top: -40px;
+  z-index: 1000;
+  font-size: 28px;
+  pointer-events: none;
+  animation: fall 2.8s linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(calc(100vh + 80px)) rotate(720deg);
+  }
+}
